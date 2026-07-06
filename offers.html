@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore current dental offers and promotions at Aura Family Dental Care, Koforidua. Free consultations, family bundles, whitening specials and more." />
+  <title>Special Offers | Aura Family Dental Care Koforidua</title>
+  <link rel="stylesheet" href="css/style.css" /><link rel="icon" href="images/logo.png?v=2" type="image/png" />
+  <style>
+    .offers-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+    .offer-card-main {
+      background:var(--white); border-radius:var(--radius-xl);
+      padding:40px 36px; border:2px solid var(--lavender-mid);
+      position:relative; overflow:hidden; transition:var(--transition);
+      display:flex; flex-direction:column; height:100%;
+    }
+    .offer-card-main:hover { border-color:var(--purple); transform:translateY(-6px); box-shadow:var(--shadow-lg); }
+    .offer-card-main.featured {
+      background:linear-gradient(135deg,var(--purple-deeper),var(--purple));
+      border-color:transparent; color:white;
+    }
+    .offer-card-main.featured h3,
+    .offer-card-main.featured p { color:white; }
+    .offer-card-main.featured .offer-badge { background:rgba(255,255,255,.2); color:white; }
+    .offer-accent { position:absolute; top:-30px; right:-30px; width:120px; height:120px; border-radius:50%; background:rgba(124,58,237,.06); }
+    .offer-card-main.featured .offer-accent { background:rgba(255,255,255,.06); }
+    .offer-icon-lg { font-size:3rem; margin-bottom:20px; }
+    .offer-title { font-size:1.375rem; font-weight:700; margin-bottom:12px; }
+    .offer-desc { font-size:.9375rem; line-height:1.75; margin-bottom:24px; }
+    .offer-note { font-size:.8125rem; opacity:.65; margin-top:12px; font-style:italic; }
+    .offer-terms { background:var(--bg-soft); border-radius:var(--radius-md); padding:20px 24px; margin-top:48px; font-size:.875rem; color:var(--mid-grey); line-height:1.7; }
+    @media(max-width:900px){ .offers-grid { grid-template-columns:1fr 1fr; } }
+    @media(max-width:600px){
+      .offers-grid { grid-template-columns:1fr; gap:20px; }
+      .offer-card-main { padding:28px 24px; }
+      .offer-title { font-size:1.2rem; }
+      .offer-desc { font-size:.9rem; }
+      .offer-note { margin-top:16px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="notice-bar">✨ New patients welcome! <strong>Free first consultation</strong> — <a href="contact.html">Book today</a> or WhatsApp <a href="https://wa.me/233544079966">054 4079 966</a></div>
+
+<nav class="nav" id="main-nav"><div class="container"><div class="nav-inner">
+  <a href="index.html" class="nav-logo"><img src="images/logo.png?v=2" alt="Aura Logo" onerror="this.style.display='none'" /><div class="nav-logo-text"><span class="brand-name">AURA</span><span class="brand-sub">Family Dental Care</span></div></a>
+  <div class="nav-links">
+    <a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a>
+    <div class="nav-dropdown"><a href="services.html" class="nav-link nav-dropdown-toggle">Services</a><div class="nav-dropdown-menu"><a href="services.html#general">General & Family Dentistry</a><a href="services.html#paediatric">Paediatric Dentistry</a><a href="services.html#whitening">Teeth Whitening</a><a href="services.html#scaling">Scaling & Polishing</a><a href="services.html#orthodontics">Orthodontics</a><a href="services.html#xray">Digital X-rays</a><a href="services.html#emergency">Emergency Care</a></div></div>
+    <a href="team.html" class="nav-link">Our Team</a><a href="locations.html" class="nav-link">Locations</a>
+    <a href="offers.html" class="nav-link active">Offers</a><a href="blog.html" class="nav-link">Blog</a>
+  </div>
+  <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Book Appointment</a>
+  <button class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+</div></div></nav>
+
+<div class="nav-mobile"><button class="nav-close">✕</button>
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a>
+  <a href="team.html">Our Team</a><a href="locations.html">Locations</a><a href="offers.html">Offers</a><a href="blog.html">Blog</a>
+  <div class="mobile-cta-group"><a href="contact.html" class="btn btn-primary">📅 Book</a><a href="https://wa.me/233544079966" class="btn btn-whatsapp">💬 WhatsApp</a></div>
+</div>
+
+<div class="page-banner">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Special Offers</span></div>
+    <h1>Exclusive Offers at<br/>Aura Family Dental Care</h1>
+    <p>Quality dental care should be accessible to every family. Explore our current promotions.</p>
+  </div>
+</div>
+
+<!-- OFFERS -->
+<section class="section">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <span class="section-label">Current Promotions</span>
+      <h2 class="section-title">Our Latest Offers</h2>
+      <div class="divider divider-center"></div>
+      <p class="section-subtitle">Take the first step toward a healthier, brighter smile — our promotions make it easier than ever.</p>
+    </div>
+
+    <div class="offers-grid">
+
+      <!-- OFFER 1: Free Consultation — FEATURED -->
+      <div class="offer-card-main featured reveal reveal-delay-1" style="grid-column:span 1;">
+        <div class="offer-accent"></div>
+        <div class="offer-badge" style="position:relative;display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.2);color:white;font-family:var(--font-head);font-size:.75rem;font-weight:700;padding:5px 14px;border-radius:var(--radius-full);margin-bottom:20px;letter-spacing:.04em;">⭐ MOST POPULAR</div>
+        <div class="offer-icon-lg">🎉</div>
+        <h3 class="offer-title">Free First Consultation</h3>
+        <p class="offer-desc">Visiting Aura for the very first time? Your initial dental consultation is completely on us. Our dentist will assess your oral health, discuss your concerns, and create a personalised care plan — at no cost to you.</p>
+        <a href="contact.html" class="btn btn-lg" style="background:white;color:var(--purple);width:100%;justify-content:center;">Claim My Free Consultation →</a>
+        <p class="offer-note">Valid for new patients only. One per household. Book via WhatsApp, phone, or the online form.</p>
+      </div>
+
+      <!-- OFFER 2: Family Bundle -->
+      <div class="offer-card-main reveal reveal-delay-2">
+        <div class="offer-accent"></div>
+        <div class="offer-badge" style="position:absolute;top:20px;right:20px;background:var(--lavender);color:var(--purple);font-family:var(--font-head);font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:var(--radius-full);">FAMILY</div>
+        <div class="offer-icon-lg">👨‍👩‍👧</div>
+        <h3 class="offer-title">Family Check-Up Bundle</h3>
+        <p class="offer-desc">Bring the whole family! Book dental check-ups for three or more family members and receive discounted scaling & polishing for all participants. Healthier smiles for everyone — together.</p>
+        <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Enquire About Family Bundle →</a>
+        <p class="offer-note">Must be booked as a group. Contact us for pricing details.</p>
+      </div>
+
+      <!-- OFFER 3: Whitening Special -->
+      <div class="offer-card-main reveal reveal-delay-3">
+        <div class="offer-accent"></div>
+        <div class="offer-badge" style="position:absolute;top:20px;right:20px;background:#FEF3C7;color:#92400E;font-family:var(--font-head);font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:var(--radius-full);">LIMITED</div>
+        <div class="offer-icon-lg">✨</div>
+        <h3 class="offer-title">Whitening + Free Cleaning</h3>
+        <p class="offer-desc">Book a professional teeth whitening session and receive a complimentary scaling & polishing treatment. Two transformative treatments — one outstanding price. Limited slots available.</p>
+        <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Book Whitening Special →</a>
+        <p class="offer-note">Subject to availability. Call ahead to confirm slots.</p>
+      </div>
+
+      <!-- OFFER 4: School Health Day -->
+      <div class="offer-card-main reveal reveal-delay-1">
+        <div class="offer-accent"></div>
+        <div class="offer-icon-lg">🏫</div>
+        <h3 class="offer-title">School & Corporate Health Day</h3>
+        <p class="offer-desc">Let Aura bring dental health education and free screenings directly to your school or organisation. Our Mobile Dental Team visits your location — no travel required for your students or employees. Contact us to schedule.</p>
+        <a href="contact.html" class="btn btn-outline-purple" style="width:100%;justify-content:center;">Request a Health Day →</a>
+        <p class="offer-note">Available for schools, colleges, and registered organisations. Subject to scheduling.</p>
+      </div>
+
+      <!-- OFFER 5: Referral Reward -->
+      <div class="offer-card-main reveal reveal-delay-2">
+        <div class="offer-accent"></div>
+        <div class="offer-badge" style="position:absolute;top:20px;right:20px;background:#D1FAE5;color:#065F46;font-family:var(--font-head);font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:var(--radius-full);">ONGOING</div>
+        <div class="offer-icon-lg">🤝</div>
+        <h3 class="offer-title">Refer a Friend & Both Save</h3>
+        <p class="offer-desc">Love your Aura experience? Refer a friend or family member and both of you receive a discount on your next treatment. The more people you help discover Aura, the more you save — everyone wins.</p>
+        <a href="contact.html" class="btn btn-outline-purple" style="width:100%;justify-content:center;">Learn More →</a>
+        <p class="offer-note">Ask our front desk team for full referral details.</p>
+      </div>
+
+      <!-- OFFER 6: Children's First Visit -->
+      <div class="offer-card-main reveal reveal-delay-3" style="background:linear-gradient(135deg,#FFFDE7,#F3E5F5);border-color:var(--lavender-mid);">
+        <div class="offer-accent" style="background:rgba(168,85,247,.06);"></div>
+        <div class="offer-icon-lg">🦖</div>
+        <h3 class="offer-title">Children's First Visit Package</h3>
+        <p class="offer-desc" style="color:var(--body-grey);">Your child's first dental visit at Aura is designed to be an adventure, not an ordeal. We offer a warm welcome, a gentle examination, and all the time your child needs — in our famous dino-chair suite.</p>
+        <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Book Child's First Visit →</a>
+        <p class="offer-note" style="color:var(--mid-grey);">Recommended from age 1. Fun, gentle, and completely relaxed.</p>
+      </div>
+
+    </div>
+
+    <!-- Terms -->
+    <div class="offer-terms reveal" style="margin-top:40px;">
+      <strong>Terms & Conditions:</strong> All offers are subject to availability and may be withdrawn or amended at any time without notice. Offers cannot be combined unless stated otherwise. Valid at both Aura Family Dental Care locations in Koforidua. Contact the clinic for full details on any specific promotion before booking.
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO CLAIM -->
+<section class="section section-bg">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <span class="section-label">Simple Process</span>
+      <h2 class="section-title">How to Claim Your Offer</h2>
+      <div class="divider divider-center"></div>
+    </div>
+    <div class="grid-4">
+      <div class="card text-center reveal reveal-delay-1">
+        <div style="font-size:2rem;margin-bottom:12px;">1️⃣</div>
+        <h4 style="margin-bottom:8px;">Choose an Offer</h4>
+        <p style="font-size:.9rem;">Select the promotion that suits you and your family from the options above.</p>
+      </div>
+      <div class="card text-center reveal reveal-delay-2">
+        <div style="font-size:2rem;margin-bottom:12px;">2️⃣</div>
+        <h4 style="margin-bottom:8px;">Get in Touch</h4>
+        <p style="font-size:.9rem;">Call us, send a WhatsApp, or complete the online booking form. Mention the offer when you contact us.</p>
+      </div>
+      <div class="card text-center reveal reveal-delay-3">
+        <div style="font-size:2rem;margin-bottom:12px;">3️⃣</div>
+        <h4 style="margin-bottom:8px;">We Confirm Your Slot</h4>
+        <p style="font-size:.9rem;">Our team will confirm your appointment and verify the offer details before your visit.</p>
+      </div>
+      <div class="card text-center reveal reveal-delay-4">
+        <div style="font-size:2rem;margin-bottom:12px;">4️⃣</div>
+        <h4 style="margin-bottom:8px;">Come In & Smile</h4>
+        <p style="font-size:.9rem;">Visit us at Awouye Junction or Ho Station and experience the Aura difference first-hand.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container">
+    <h2>Don't Miss Out on These Offers</h2>
+    <p>Contact us today to claim your promotion — our team will guide you to the right treatment and the best available deal.</p>
+    <div class="btn-group" style="justify-content:center;">
+      <a href="contact.html" class="btn btn-primary btn-lg" style="background:white;color:var(--purple);">📅 Book Now & Save</a>
+      <a href="https://wa.me/233544079966?text=Hello%2C%20I%27d%20like%20to%20claim%20one%20of%20your%20current%20offers." class="btn btn-whatsapp btn-lg" target="_blank">💬 WhatsApp to Claim</a>
+      <a href="tel:+233544079966" class="btn btn-outline btn-lg">📞 054 4079 966</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer-grid">
+  <div class="footer-brand"><div class="nav-logo" style="margin-bottom:16px;"><img src="images/logo.png?v=2" alt="Aura Logo" style="height:40px;width:auto;" onerror="this.style.display='none'" /><div class="nav-logo-text"><span class="brand-name" style="color:white;">AURA</span><span class="brand-sub">Family Dental Care</span></div></div><p class="footer-tagline">"The Aura of Quality, The Art of Dentistry."</p></div>
+  <div class="footer-col"><h4>Quick Links</h4><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="team.html">Team</a><a href="locations.html">Locations</a><a href="offers.html">Offers</a><a href="blog.html">Blog</a><a href="contact.html">Book</a></div></div>
+  <div class="footer-col"><h4>Services</h4><div class="footer-links"><a href="services.html#general">General Dentistry</a><a href="services.html#paediatric">Paediatric</a><a href="services.html#whitening">Whitening</a><a href="services.html#scaling">Scaling</a><a href="services.html#emergency">Emergency</a></div></div>
+  <div class="footer-col"><h4>Contact</h4><div class="footer-contact-item"><svg class="icon" width="16" height="16" fill="none" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.8"><path d="M3 3.5c0-.83.67-1.5 1.5-1.5h1.19a1.5 1.5 0 0 1 1.42 1.03l.73 2.18a1.5 1.5 0 0 1-.34 1.55L6.7 7.56A10.5 10.5 0 0 0 10.44 11.3l.8-.8a1.5 1.5 0 0 1 1.55-.34l2.18.73A1.5 1.5 0 0 1 16 12.31V13.5A1.5 1.5 0 0 1 14.5 15C8.15 15 3 9.85 3 3.5Z"/></svg><span><a href="tel:+233544079966">054 4079 966</a><br/><a href="tel:+233205245565">020 524 5565</a></span></div></div>
+</div><div class="footer-bottom"><p>© 2025 Aura Family Dental Care. All rights reserved.</p><p>Website by <a href="#" style="color:var(--purple-glow);">The Huntsman</a></p></div></div></footer>
+
+<a href="https://wa.me/233544079966?text=Hello%20Aura%20Family%20Dental%2C%20I%27d%20like%20to%20book%20an%20appointment." class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><div class="whatsapp-pulse"></div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg><span class="whatsapp-fab-label">Chat with Us</span></a>
+<script src="js/main.js"></script>
+</body>
+</html>

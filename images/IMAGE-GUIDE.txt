@@ -1,0 +1,110 @@
+============================================================
+  AURA FAMILY DENTAL CARE — IMAGE GUIDE
+  For Developer & Client
+  Website by The Huntsman
+============================================================
+
+RENAME AND PLACE YOUR IMAGES AS FOLLOWS:
+All image files go inside the /images/ folder.
+
+─────────────────────────────────────────────
+REQUIRED IMAGES (main site)
+─────────────────────────────────────────────
+
+images/logo.png
+  → The Aura Family Dental Care logo (Image 6: purple figure logo)
+  → Recommended: transparent PNG, ~300×300px minimum
+  → Used in: Navigation (all pages), Hero, Footer, favicon
+
+images/exterior.jpg
+  → Exterior building photo (Image 5: rooftop sign, building facade)
+  → Already copied to this folder during build
+  → Used in: Homepage location card (Main Clinic)
+
+images/adult-treatment.jpg
+  → Adult dental treatment room (Image 2: purple chair, modern unit)
+  → Used in: Homepage (Why Choose Us), About page, Services (General)
+
+images/kids-dino-chair.jpg
+  → Children's paediatric suite with dinosaur dental chair (Image 3)
+  → Used in: Homepage Paediatric Feature block, Services (Paediatric)
+  → ⭐ HIGH-IMPACT IMAGE — make sure this one is sharp and vibrant
+
+images/reception.jpg
+  → Reception/lobby area (Image 4: AURA FAMILY DENTAL CARE sign above archway)
+  → Used in: About page banner area, Team page, Blog article
+
+images/services-board.jpg
+  → Services signage board (Image 1: purple services list + contact board)
+  → Used in: Services page (Digital X-rays section)
+
+images/annex.jpg
+  → Annex clinic photo (obtain separately — a photo of the Ho Station location)
+  → Used in: Locations page (Annex Clinic card)
+  → If not available, the placeholder will show until added
+
+─────────────────────────────────────────────
+TEAM PHOTOS (team.html)
+─────────────────────────────────────────────
+Create a subfolder: images/team/
+
+images/team/dr-lead.jpg          → Lead Dentist / Clinic Director
+images/team/dr-associate.jpg     → Associate Dentist
+images/team/dr-paeds.jpg         → Paediatric Dental Officer
+images/team/nurse-1.jpg          → Senior Dental Nurse (optional)
+images/team/nurse-2.jpg          → Dental Nurse (optional)
+images/team/manager.jpg          → Practice Manager (optional)
+
+Recommended specs:
+- Square crop: 400×400px or 600×600px
+- White, light grey, or soft purple background
+- Professional clinical attire (white coat or scrubs)
+- Friendly, warm expression — approachable not clinical
+
+─────────────────────────────────────────────
+HOW TO SET THE FAVICON
+─────────────────────────────────────────────
+The favicon is already referenced as: <link rel="icon" href="images/logo.png">
+If you have a dedicated .ico or small square PNG, rename it logo.png
+or update the href in each HTML file's <head> section.
+
+─────────────────────────────────────────────
+OG IMAGE (Social sharing preview)
+─────────────────────────────────────────────
+For Facebook/WhatsApp link previews, add to each page's <head>:
+  <meta property="og:image" content="images/exterior.jpg" />
+The exterior.jpg is a good default og:image.
+Ideal og:image size: 1200×630px
+
+─────────────────────────────────────────────
+IMAGE OPTIMISATION (before launch)
+─────────────────────────────────────────────
+Before deploying to Netlify:
+1. Convert all images to WebP format using squoosh.app or imagemagick
+2. Target: under 200KB per image, under 80KB for small/thumbnail images
+3. Keep originals in a /images/originals/ backup folder
+4. Name the optimised files exactly as listed above
+
+─────────────────────────────────────────────
+GOOGLE MAPS EMBED (locations.html)
+─────────────────────────────────────────────
+On the Locations page, replace the .map-placeholder divs with:
+
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=PASTE_YOUR_EMBED_CODE_HERE" 
+    width="100%" 
+    height="320" 
+    style="border:0; border-radius:20px;" 
+    allowfullscreen 
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+
+To get embed code:
+  1. Open Google Maps → search your clinic
+  2. Click Share → Embed a map → Copy HTML
+  3. Paste the src URL into the iframe above
+
+============================================================
+  Built by The Huntsman · aura-dental-website · 2025
+============================================================
