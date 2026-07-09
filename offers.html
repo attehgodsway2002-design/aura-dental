@@ -6,7 +6,7 @@
   <title>Special Offers | Aura Family Dental Care Koforidua</title>
   <link rel="stylesheet" href="css/style.css" /><link rel="icon" href="images/logo.png?v=2" type="image/png" />
   <style>
-    .offers-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+    .offers-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px; }
     .offer-card-main {
       background:var(--white); border-radius:var(--radius-xl);
       padding:40px 36px; border:2px solid var(--lavender-mid);
@@ -28,9 +28,9 @@
     .offer-desc { font-size:.9375rem; line-height:1.75; margin-bottom:24px; }
     .offer-note { font-size:.8125rem; opacity:.65; margin-top:12px; font-style:italic; }
     .offer-terms { background:var(--bg-soft); border-radius:var(--radius-md); padding:20px 24px; margin-top:48px; font-size:.875rem; color:var(--mid-grey); line-height:1.7; }
-    @media(max-width:900px){ .offers-grid { grid-template-columns:1fr 1fr; } }
+    @media(max-width:900px){ .offers-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
     @media(max-width:600px){
-      .offers-grid { grid-template-columns:1fr; gap:20px; }
+      .offers-grid { grid-template-columns:minmax(0,1fr); gap:20px; }
       .offer-card-main { padding:28px 24px; }
       .offer-title { font-size:1.2rem; }
       .offer-desc { font-size:.9rem; }
@@ -60,7 +60,7 @@
   <div class="mobile-cta-group"><a href="contact.html" class="btn btn-primary">📅 Book</a><a href="https://wa.me/233544079966" class="btn btn-whatsapp">💬 WhatsApp</a></div>
 </div>
 
-<div class="page-banner">
+<div class="page-banner" style="background-image: url('images/hero-image.jpg?v=2');">
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Special Offers</span></div>
     <h1>Exclusive Offers at<br/>Aura Family Dental Care</h1>

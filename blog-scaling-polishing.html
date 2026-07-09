@@ -7,7 +7,7 @@
   <title>Why Regular Scaling & Polishing Matters | Aura Family Dental Care</title>
   <link rel="stylesheet" href="css/style.css" /><link rel="icon" href="images/logo.png?v=2" type="image/png" />
   <style>
-    .article-layout { display:grid; grid-template-columns:1fr 320px; gap:56px; align-items:start; }
+    .article-layout { display:grid; grid-template-columns:minmax(0,1fr) 320px; gap:56px; align-items:start; }
     .article-sidebar { position:sticky; top:100px; }
     .article-sidebar .sidebar-widget { background:var(--white); border-radius:var(--radius-lg); padding:28px; box-shadow:var(--shadow-sm); border:1px solid var(--lavender); margin-bottom:24px; }
     .article-sidebar .sidebar-widget h4 { font-family:var(--font-head); font-size:.9375rem; font-weight:700; margin-bottom:16px; padding-bottom:12px; border-bottom:2px solid var(--lavender); }
@@ -18,7 +18,7 @@
     .article-meta-bar { display:flex; gap:20px; flex-wrap:wrap; align-items:center; padding:20px 0; border-bottom:2px solid var(--lavender); margin-bottom:36px; }
     .article-meta-item { display:flex; align-items:center; gap:6px; font-size:.875rem; color:var(--mid-grey); font-family:var(--font-head); }
     .share-link { display:flex; align-items:center; gap:8px; padding:10px 16px; border-radius:var(--radius-full); font-family:var(--font-head); font-size:.8125rem; font-weight:600; cursor:pointer; transition:var(--transition); text-decoration:none; }
-    @media(max-width:900px){ .article-layout { grid-template-columns:1fr; } .article-sidebar { position:static; } }
+    @media(max-width:900px){ .article-layout { grid-template-columns:minmax(0,1fr); } .article-sidebar { position:static; } }
   </style>
 </head>
 <body>

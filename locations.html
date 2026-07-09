@@ -51,7 +51,7 @@
   </div>
 </div>
 
-<div class="page-banner">
+<div class="page-banner" style="background-image: url('images/hero-image.jpg?v=2');">
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Locations & Hours</span></div>
     <h1>Find Aura Family Dental Care<br/>Near You</h1>
@@ -82,7 +82,7 @@
 <!-- ── LOCATION 1 ── -->
 <section class="section" id="main-clinic">
   <div class="container">
-    <div class="location-section" style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;">
+    <div class="location-section">
       <!-- Info -->
       <div class="reveal">
         <span class="location-badge" style="margin-bottom:20px;display:inline-block;">★ Main Clinic</span>
@@ -129,24 +129,14 @@
           <img src="images/jjjdhdd.webp" alt="Aura Family Dental Care Main Clinic exterior, Awouye Junction Koforidua"
                onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\'>🏥</div>'" />
         </div>
-        <!-- MAP PLACEHOLDER — Replace with actual Google Maps embed -->
-        <div class="map-placeholder">
-          <span class="map-icon">🗺️</span>
-          <strong>Google Maps</strong>
-          <span style="font-size:.8125rem;color:var(--mid-grey);text-align:center;padding:0 20px;">
-            Replace this block with a Google Maps iframe:<br/>
-            Awouye Junction / Total 6, Koforidua, Eastern Region
-          </span>
-          <a href="https://maps.google.com/?q=Awouye+Total+6+Koforidua+Ghana" class="btn btn-outline-purple btn-sm" target="_blank">Open in Google Maps ↗</a>
-        </div>
-        <!-- 
-          DEVELOPER: Replace above div with:
-          <iframe 
-            src="https://www.google.com/maps/embed?pb=YOUR_EMBED_CODE_HERE" 
-            width="100%" height="320" style="border:0;border-radius:20px;" 
-            allowfullscreen loading="lazy">
+        <div class="map-embed">
+          <iframe
+            src="https://www.google.com/maps?q=Awouye+Total+6,+Koforidua,+Ghana&output=embed"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Map to Aura Family Dental Care — Awouye Junction">
           </iframe>
-        -->
+        </div>
+        <a href="https://maps.google.com/?q=Awouye+Total+6+Koforidua+Ghana" class="btn btn-outline-purple btn-sm" style="margin-top:12px;" target="_blank">Open in Google Maps ↗</a>
       </div>
     </div>
   </div>
@@ -158,21 +148,21 @@
 <!-- ── LOCATION 2 ── -->
 <section class="section section-bg" id="annex">
   <div class="container">
-    <div class="location-section" style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;">
+    <div class="location-section">
       <!-- Photo + Map -->
       <div class="reveal">
         <div class="img-frame" style="height:240px;display:flex;align-items:center;justify-content:center;font-size:4rem;margin-bottom:20px;overflow:hidden;padding:0;">
           <img src="images/jjjdhdd.webp" alt="Aura Family Dental Care clinic building exterior" style="width:100%;height:100%;object-fit:cover;display:block;"
                onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\'>🏥</div>'" />
         </div>
-        <div class="map-placeholder">
-          <span class="map-icon">🗺️</span>
-          <strong>Google Maps</strong>
-          <span style="font-size:.8125rem;color:var(--mid-grey);text-align:center;padding:0 20px;">
-            Replace with iframe:<br/>Ho Station, Koforidua (Near All Nations University)
-          </span>
-          <a href="https://maps.google.com/?q=Ho+Station+Koforidua+Ghana" class="btn btn-outline-purple btn-sm" target="_blank">Open in Google Maps ↗</a>
+        <div class="map-embed">
+          <iframe
+            src="https://www.google.com/maps?q=All+Nations+University,+Koforidua,+Ghana&output=embed"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Map to Aura Family Dental Care — Ho Station Annex">
+          </iframe>
         </div>
+        <a href="https://maps.google.com/?q=Ho+Station+Koforidua+Ghana" class="btn btn-outline-purple btn-sm" style="margin-top:12px;" target="_blank">Open in Google Maps ↗</a>
       </div>
 
       <!-- Info -->

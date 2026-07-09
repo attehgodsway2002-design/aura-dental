@@ -6,11 +6,11 @@
   <title>Blog & Dental Health Resources | Aura Family Dental Care</title>
   <link rel="stylesheet" href="css/style.css" /><link rel="icon" href="images/logo.png?v=2" type="image/png" />
   <style>
-    .blog-grid { display:grid; grid-template-columns:2fr 1fr; gap:48px; align-items:start; }
+    .blog-grid { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:48px; align-items:start; }
     .blog-main-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; align-items:stretch; }
     .blog-card-featured {
       grid-column: span 2;
-      display:grid; grid-template-columns:1.2fr 1fr; gap:0;
+      display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:0;
       border-radius:var(--radius-xl); overflow:hidden;
       box-shadow:var(--shadow-md); border:1px solid rgba(124,58,237,.08);
       transition:var(--transition); text-decoration:none; color:inherit;
@@ -42,8 +42,8 @@
     .blog-filter-row { display:flex; align-items:center; flex-wrap:wrap; gap:6px; }
     .blog-filter-label { font-family:var(--font-head); font-size:.875rem; font-weight:600; color:var(--mid-grey); margin-right:4px; }
 
-    @media(max-width:900px){ .blog-grid { grid-template-columns:1fr; } .blog-card-featured { grid-template-columns:1fr; grid-column:span 1; } .blog-card-featured .blog-card-img { min-height:200px; } }
-    @media(max-width:600px){ .blog-main-grid { grid-template-columns:1fr; } .blog-filter-row { align-items:flex-start; } .blog-filter-label { width:100%; margin-right:0; margin-bottom:2px; } .category-pill { margin:4px 6px 4px 0; padding:7px 12px; } }
+    @media(max-width:900px){ .blog-grid { grid-template-columns:minmax(0,1fr); } .blog-card-featured { grid-template-columns:minmax(0,1fr); grid-column:span 1; } .blog-card-featured .blog-card-img { min-height:200px; } }
+    @media(max-width:600px){ .blog-main-grid { grid-template-columns:minmax(0,1fr); } .blog-filter-row { align-items:flex-start; } .blog-filter-label { width:100%; margin-right:0; margin-bottom:2px; } .category-pill { margin:4px 6px 4px 0; padding:7px 12px; } }
   </style>
 </head>
 <body>
@@ -68,7 +68,7 @@
   <div class="mobile-cta-group"><a href="contact.html" class="btn btn-primary">📅 Book</a><a href="https://wa.me/233544079966" class="btn btn-whatsapp">💬 WhatsApp</a></div>
 </div>
 
-<div class="page-banner">
+<div class="page-banner" style="background-image: url('images/hero-image.jpg?v=2');">
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Blog & Resources</span></div>
     <h1>Your Dental Health<br/>Resource Centre</h1>

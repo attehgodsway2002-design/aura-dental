@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="css/style.css" />
   <link rel="icon" href="images/logo.png?v=2" type="image/png" />
   <style>
-    .contact-grid { display:grid; grid-template-columns:1fr 1.2fr; gap:56px; align-items:start; }
+    .contact-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.2fr); gap:56px; align-items:start; }
     .contact-info-card { background:var(--white); border-radius:var(--radius-xl); padding:40px; box-shadow:var(--shadow-md); border:1px solid var(--lavender); }
     .contact-method { display:flex; gap:16px; padding:20px 0; border-bottom:1px solid var(--light-grey); }
     .contact-method:last-child { border-bottom:none; }
@@ -27,7 +27,7 @@
     .form-success { display:none; background:#F0FDF4; border:1px solid #86EFAC; border-radius:var(--radius-lg); padding:32px; text-align:center; }
     .form-success h3 { color:#15803D; margin-bottom:8px; }
     .form-success p { color:#166534; font-size:.9375rem; }
-    @media(max-width:768px){ .contact-grid { grid-template-columns:1fr; } .booking-form-card,.contact-info-card { padding:28px 20px; } }
+    @media(max-width:768px){ .contact-grid { grid-template-columns:minmax(0,1fr); } .booking-form-card,.contact-info-card { padding:28px 20px; } }
   </style>
 </head>
 <body>
@@ -73,7 +73,7 @@
   </div>
 </div>
 
-<div class="page-banner">
+<div class="page-banner" style="background-image: url('images/hero-image.jpg?v=2');">
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Book Appointment</span></div>
     <h1>We'd Love to Hear From You</h1>
@@ -185,13 +185,13 @@
           </div>
 
           <!-- 
-            DEVELOPER: For Netlify deployment, add:
+            DEVELOPER: For Netlify deployment, keep:
             - data-netlify="true"
             - name="appointment-request" 
-            to the <form> tag below.
-            For other backends, add your action URL.
+            - action="/contact.html"
+            For other backends, update the action URL.
           -->
-          <form id="booking-form" name="appointment-request" method="POST" data-netlify="true">
+          <form id="booking-form" name="appointment-request" method="POST" action="/contact.html" data-netlify="true">
             <input type="hidden" name="form-name" value="appointment-request" />
 
             <div class="form-grid">
@@ -326,52 +326,38 @@
 <script>
   const form = document.getElementById('booking-form');
   const success = document.getElementById('form-success');
+
   if (form && success) {
-    form.addEventListener('submit', function(e) {
+    form.addEventListener('submit', async function(e) {
       e.preventDefault();
       const submitBtn = form.querySelector('[type="submit"]');
       if (submitBtn) {
-        submitBtn.textContent = 'Preparing email…';
+        submitBtn.textContent = 'Sending…';
         submitBtn.disabled = true;
       }
 
-      const data = new FormData(form);
-      const details = {
-        name: data.get('full-name') || 'Not provided',
-        phone: data.get('phone') || 'Not provided',
-        email: data.get('email') || 'Not provided',
-        clinic: data.get('clinic') || 'Not provided',
-        service: data.get('service') || 'Not provided',
-        date: data.get('preferred-date') || 'Not provided',
-        time: data.get('preferred-time') || 'Not provided',
-        child: data.get('is-child') || 'Not provided',
-        referral: data.get('referral') || 'Not provided',
-        notes: data.get('notes') || 'None',
-      };
+      try {
+        const response = await fetch(form.action || window.location.pathname, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: {
+            'Accept': 'application/x-www-form-urlencoded'
+          }
+        });
 
-      const subject = `Appointment Request: ${details.name}`;
-      const body = [
-        `Full Name: ${details.name}`,
-        `Phone: ${details.phone}`,
-        `Email: ${details.email}`,
-        `Preferred Clinic: ${details.clinic}`,
-        `Service Required: ${details.service}`,
-        `Preferred Date: ${details.date}`,
-        `Preferred Time: ${details.time}`,
-        `Appointment for a child?: ${details.child}`,
-        `How did you hear about us?: ${details.referral}`,
-        `Additional Notes: ${details.notes}`,
-        '',
-        'Please contact me to confirm my appointment request.',
-      ].join('\n');
+        if (!response.ok) {
+          throw new Error('Form submission failed.');
+        }
 
-      const mailtoLink = `mailto:aurafamilydentalclinic@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      window.location.href = mailtoLink;
-
-      setTimeout(() => {
         form.style.display = 'none';
         success.style.display = 'block';
-      }, 600);
+      } catch (error) {
+        if (submitBtn) {
+          submitBtn.textContent = 'Request My Appointment →';
+          submitBtn.disabled = false;
+        }
+        alert('Sorry, we could not submit your request right now. Please refresh and try again, or contact us directly by phone or WhatsApp.');
+      }
     });
   }
 </script>
